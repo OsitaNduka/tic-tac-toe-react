@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tic-Tac-Toe React Game
 
 A modern, interactive Tic-Tac-Toe game built with React featuring a beautiful UI, score tracking, and smooth animations.
@@ -28,3 +29,7 @@ A modern, interactive Tic-Tac-Toe game built with React featuring a beautiful UI
 1. Clone the repository:
 ```bash
 git clone https://github.com/OsitaNduka/tic-tac-toe-react.git
+=======
+# tic-tac-toe-react
+"A modern Tic-Tac-Toe game built with React"
+>>>>>>> aaff5779b8100a7ff78f994111df632d73cb1164

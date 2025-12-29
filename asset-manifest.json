@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tic-tac-toe-react/static/css/main.dd70eae1.css",
+    "main.js": "/tic-tac-toe-react/static/js/main.c22c70b2.js",
+    "index.html": "/tic-tac-toe-react/index.html",
+    "main.dd70eae1.css.map": "/tic-tac-toe-react/static/css/main.dd70eae1.css.map",
+    "main.c22c70b2.js.map": "/tic-tac-toe-react/static/js/main.c22c70b2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dd70eae1.css",
+    "static/js/main.c22c70b2.js"
+  ]
+}
